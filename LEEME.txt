@@ -1,0 +1,20 @@
+NUESTRA ESFERA · cómo publicarla en GitHub Pages
+
+Carpetas:
+  index.html            la página
+  fotos/medallas/       las fotos ya convertidas en medallas
+  fotos/originales/     las fotos originales (solo si incluiste el botón de administración)
+  fotos/escudo.png      el escudo en alta resolución
+  musica/               las canciones, en el orden de la lista
+
+Pasos:
+  1. En github.com crea un repositorio público (por ejemplo: nuestra-esfera).
+  2. Descomprime este ZIP en tu computadora.
+  3. En el repositorio: Add file > Upload files. Arrastra TODO el contenido de la carpeta
+     descomprimida (index.html, fotos, musica). GitHub conserva las carpetas.
+  4. Commit changes.
+  5. Settings > Pages > Branch: main, carpeta / (root) > Save.
+  6. En uno o dos minutos: https://TU-USUARIO.github.io/nuestra-esfera/
+
+Para cambiar una canción: reemplaza el archivo en musica/ con el MISMO nombre.
+Para cambios mayores: abre index.html (con Live Server en VS Code), usa el panel y vuelve a descargar el ZIP.
